@@ -1,0 +1,41 @@
+.host-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.host-header {
+  background: #1976d2;
+  color: white;
+  padding: 1rem 2rem;
+  
+  h1 {
+    margin: 0;
+    font-size: 1.5rem;
+  }
+  
+  nav {
+    margin-top: 1rem;
+    
+    a {
+      color: white;
+      text-decoration: none;
+      padding: 0.5rem 1rem;
+      border-radius: 4px;
+      margin-right: 1rem;
+      
+      &.active {
+        background: rgba(255, 255, 255, 0.2);
+      }
+      
+      &:hover {
+        background: rgba(255, 255, 255, 0.1);
+      }
+    }
+  }
+}
+
+.host-content {
+  flex: 1;
+  padding: 2rem;
+}
